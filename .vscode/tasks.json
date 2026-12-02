@@ -1,0 +1,30 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start QuickMart backend",
+			"type": "shell",
+			"command": "backend\\venv\\Scripts\\python.exe",
+			"args": [
+				"backend\\run.py"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Share QuickMart temporarily",
+			"type": "shell",
+			"command": "npx.cmd",
+			"args": [
+				"--yes",
+				"localtunnel",
+				"--port",
+				"5173",
+				"--local-host",
+				"localhost"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
