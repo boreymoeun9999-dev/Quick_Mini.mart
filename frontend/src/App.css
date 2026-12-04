@@ -16,7 +16,7 @@ button { cursor: pointer; }
 .sidebar-user{display:grid;gap:3px;padding:0 12px 14px;margin:-12px 0 10px;border-bottom:1px solid #263244}.sidebar-user strong{font-size:12px}.sidebar-user small{color:#96a1b5;font-size:11px}
 .brand-mark { width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; background: #2563eb; color: white; font-size: 26px; font-weight: 800; box-shadow: 0 12px 30px rgba(37,99,235,.25); }
 .brand-mark.small { width: 38px; height: 38px; border-radius: 11px; font-size: 17px; }
-.sidebar nav { display: grid; gap: 5px; flex: 1; min-height: 0; overflow-y: auto; }
+.sidebar nav { display: grid; align-content: start; gap: 5px; flex: 1; min-height: 0; overflow-y: auto; }
 .sidebar nav button, .logout { border: 0; background: transparent; color: #abb5c7; height: 44px; border-radius: 9px; display: flex; align-items: center; gap: 11px; padding: 0 12px; text-align: left; }
 .sidebar nav button:hover, .sidebar nav button.active { background: #1d293b; color: #fff; }
 .sidebar nav button.active { box-shadow: inset 3px 0 #3b82f6; }
@@ -56,7 +56,7 @@ button { cursor: pointer; }
 
 .product-image{position:relative;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,#eff6ff,#ecfdf5);color:#4b78c2}
 .product-image img{display:block;width:100%;height:100%;object-fit:cover}
-.image-fallback{display:grid;place-items:center;width:100%;height:100%;color:#7b96c2}
+.image-fallback{display:block;width:100%;height:100%;object-fit:cover}
 .product-table-name{display:flex;align-items:center;gap:10px;min-width:180px}
 .product-table-name .product-image{width:42px;height:42px;flex:0 0 42px;border-radius:8px}
 .pos-product-image{width:100%;height:84px;border-radius:8px;margin-bottom:2px}
@@ -214,8 +214,10 @@ button { cursor: pointer; }
 .profile-table table{width:100%;min-width:0;table-layout:fixed}
 .profile-table th,.profile-table td{padding:10px 9px;vertical-align:middle;overflow-wrap:anywhere}
 .profile-name strong{min-width:0;overflow-wrap:anywhere}
-.customer-profile-table table{min-width:760px}
-.customer-profile-table th:nth-child(1){width:20%}.customer-profile-table th:nth-child(2){width:13%}.customer-profile-table th:nth-child(3){width:22%}.customer-profile-table th:nth-child(4){width:12%}.customer-profile-table th:nth-child(5){width:18%}.customer-profile-table th:nth-child(6){width:15%}
+.customer-profile-table table{min-width:820px}
+.customer-profile-table th:nth-child(1){width:24%}.customer-profile-table th:nth-child(2){width:14%}.customer-profile-table th:nth-child(3){width:22%}.customer-profile-table th:nth-child(4){width:12%}.customer-profile-table th:nth-child(5){width:15%}.customer-profile-table th:nth-child(6){width:13%}
+.customer-profile-table .profile-name{white-space:normal}
+.customer-profile-table .profile-name strong{flex:1;line-height:1.35}
 .supplier-profile-table table{min-width:1280px}
 .supplier-profile-table th:nth-child(1){width:16%}.supplier-profile-table th:nth-child(2){width:12%}.supplier-profile-table th:nth-child(3){width:24%}.supplier-profile-table th:nth-child(4){width:17%}.supplier-profile-table th:nth-child(5){width:11%}.supplier-profile-table th:nth-child(6){width:11%}.supplier-profile-table th:nth-child(7){width:9%}
 .supplier-profile-table td:nth-child(1),.supplier-profile-table td:nth-child(2),.supplier-profile-table td:nth-child(3),.supplier-profile-table td:nth-child(5),.supplier-profile-table td:nth-child(6),.supplier-profile-table td:nth-child(7){white-space:nowrap;overflow-wrap:normal}

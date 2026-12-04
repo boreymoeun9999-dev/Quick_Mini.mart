@@ -418,7 +418,7 @@ function ProductImage({ src, alt, className = "" }) {
     <div className={`product-image ${className}`}>
       {src && !failed
         ? <img src={src} alt={alt} loading="lazy" onError={() => setFailedSrc(src)} />
-        : <span className="image-fallback" aria-label={`${alt} image unavailable`}><Boxes size={22} /></span>}
+        : <img className="image-fallback" src="/product-placeholder.png" alt={`${alt} placeholder`} loading="lazy" />}
     </div>
   );
 }
